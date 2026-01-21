@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OilSimulation.Api/OilSimulation.Api.csproj" />
+  <Project Path="OilSimulation.Application/OilSimulation.Application.csproj" />
+  <Project Path="OilSimulation.Domain/OilSimulation.Domain.csproj" />
+  <Project Path="OilSimulation.Infrastructure/OilSimulation.Infrastructure.csproj" />
+</Solution>
