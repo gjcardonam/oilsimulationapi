@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
 using FluentValidation;
 using OilSimulation.Application.Validation;
+using OilSimulation.Application.Simulation;
 using OilSimulation.Domain.Models;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -12,6 +13,7 @@ builder.Services.ConfigureHttpJsonOptions(options =>
 });
 builder.Services.AddValidatorsFromAssemblyContaining<SimulationRequestValidator>();
 builder.Services.AddScoped<IValidationService, SimulationValidationService>();
+builder.Services.AddScoped<IPipeNetworkBuilder, PipeNetworkBuilder>();
 
 var app = builder.Build();
 
@@ -33,5 +35,13 @@ app.MapPost("/api/simulations/validate",
         return result.IsValid ? Results.Ok(result) : Results.BadRequest(result);
     })
     .WithName("ValidateSimulationPayload");
+
+app.MapPost("/api/simulations/inspect-network",
+    (SimulationRequest request, IPipeNetworkBuilder networkBuilder) =>
+    {
+        var network = networkBuilder.Build(request);
+        return Results.Ok(network);
+    })
+    .WithName("InspectSimulationNetwork");
 
 app.Run();
