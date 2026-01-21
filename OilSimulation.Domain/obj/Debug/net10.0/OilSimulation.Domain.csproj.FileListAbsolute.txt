@@ -1,0 +1,11 @@
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\bin\Debug\net10.0\OilSimulation.Domain.deps.json
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\bin\Debug\net10.0\OilSimulation.Domain.dll
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\bin\Debug\net10.0\OilSimulation.Domain.pdb
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.AssemblyInfoInputs.cache
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.AssemblyInfo.cs
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.csproj.CoreCompileInputs.cache
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.dll
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\refint\OilSimulation.Domain.dll
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\OilSimulation.Domain.pdb
+C:\Users\gjcar\Documents\oilsim2\OilSimulationApi\OilSimulation.Domain\obj\Debug\net10.0\ref\OilSimulation.Domain.dll

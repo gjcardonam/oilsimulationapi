@@ -1,0 +1,219 @@
+{
+  "requestId": "sim-2026-01-20-001",
+  "requestedAt": "2026-01-20T14:25:10Z",
+  "reservoir": {
+    "name": "Yacimiento Norte A-12",
+    "field": "Campo Aurora",
+    "formation": "Formacion Delta",
+    "depthTopMd": 3150.0,
+    "depthBottomMd": 3480.0,
+    "temperatureC": 96.0,
+    "pressureKpa": 36500.0,
+    "porosityFraction": 0.18,
+    "permeabilityMd": 220.0,
+    "waterSaturationFraction": 0.28,
+    "gasOilContactDepthMd": 3215.0,
+    "oilWaterContactDepthMd": 3430.0,
+    "initialGasOilRatioScfPerStb": 620.0
+  },
+  "fluid": {
+    "oilApiGravity": 32.5,
+    "oilViscosityCp": 3.8,
+    "gasSpecificGravity": 0.72,
+    "waterSalinityPpm": 62000.0,
+    "waterViscosityCp": 0.55,
+    "oilFormationVolumeFactorRbPerStb": 1.32,
+    "gasFormationVolumeFactorRbPerMscf": 0.0054,
+    "bubblePointPressureKpa": 17800.0,
+    "solutionGasOilRatioScfPerStb": 580.0,
+    "compressibilityOilPerKpa": 0.00000085,
+    "compressibilityWaterPerKpa": 0.00000045
+  },
+  "well": {
+    "name": "AUR-12",
+    "apiNumber": "30-039-22345-00-00",
+    "isHorizontal": false,
+    "totalMeasuredDepthMd": 3520.0,
+    "trueVerticalDepthMd": 3400.0,
+    "kickOffPointMd": 1200.0,
+    "buildRateDegPer100m": 3.0,
+    "wellhead": {
+      "elevationMeters": 125.0,
+      "tubingHeadPressureKpa": 9800.0,
+      "casingHeadPressureKpa": 10200.0,
+      "treeType": "API 6A SL"
+    },
+    "casing": [
+      {
+        "topDepthMd": 0.0,
+        "bottomDepthMd": 1500.0,
+        "outerDiameterIn": 13.375,
+        "innerDiameterIn": 12.415,
+        "roughnessMm": 0.045,
+        "weightLbsPerFt": 72.0,
+        "grade": "K-55"
+      },
+      {
+        "topDepthMd": 1500.0,
+        "bottomDepthMd": 3500.0,
+        "outerDiameterIn": 9.625,
+        "innerDiameterIn": 8.535,
+        "roughnessMm": 0.045,
+        "weightLbsPerFt": 53.5,
+        "grade": "P-110"
+      }
+    ],
+    "tubing": [
+      {
+        "topDepthMd": 0.0,
+        "bottomDepthMd": 3400.0,
+        "outerDiameterIn": 3.5,
+        "innerDiameterIn": 2.992,
+        "roughnessMm": 0.03,
+        "weightLbsPerFt": 9.2,
+        "grade": "L-80"
+      }
+    ],
+    "completion": {
+      "completionType": "Cased hole",
+      "perforations": [
+        {
+          "topMd": 3350.0,
+          "bottomMd": 3380.0,
+          "shotDensitySpf": 12.0,
+          "phasingDegrees": 60.0
+        }
+      ],
+      "skinFactor": 2.5,
+      "productivityIndexStbPerDayPerKpa": 0.24
+    }
+  },
+  "surfaceEquipment": {
+    "separator": {
+      "separatorType": "Three-phase",
+      "operatingPressureKpa": 850.0,
+      "operatingTemperatureC": 48.0,
+      "liquidResidenceTimeMin": 6.0,
+      "gasCapacityMscfPerDay": 9.5
+    },
+    "choke": {
+      "cv": 24.0,
+      "openingFraction": 0.65,
+      "upstreamPressureKpa": 9800.0,
+      "downstreamPressureKpa": 2100.0
+    },
+    "flowline": {
+      "lengthMeters": 1800.0,
+      "innerDiameterIn": 3.0,
+      "roughnessMm": 0.045,
+      "elevationChangeMeters": 40.0,
+      "ambientTemperatureC": 28.0
+    }
+  },
+  "artificialLift": {
+    "type": "Esp",
+    "esp": {
+      "pumpDepthMd": 2850.0,
+      "motorPowerHp": 800.0,
+      "stages": 210,
+      "frequencyHz": 55.0,
+      "pumpIntakePressureKpa": 12500.0,
+      "pumpDischargePressureKpa": 16800.0,
+      "maxOperatingTemperatureC": 140.0,
+      "gasSeparatorEnabled": true
+    },
+    "gasLift": null
+  },
+  "models": {
+    "inflow": {
+      "name": "Vogel",
+      "parameters": [
+        {
+          "name": "Pr",
+          "value": 36500.0,
+          "unit": "kPa"
+        },
+        {
+          "name": "Pb",
+          "value": 17800.0,
+          "unit": "kPa"
+        }
+      ]
+    },
+    "wellbore": {
+      "name": "BeggsBrill",
+      "parameters": [
+        {
+          "name": "LiquidHoldupCorrelation",
+          "value": 1.0,
+          "unit": "-"
+        },
+        {
+          "name": "FlowRegimeTransition",
+          "value": 2.0,
+          "unit": "-"
+        }
+      ]
+    },
+    "pvt": {
+      "name": "Standing",
+      "parameters": [
+        {
+          "name": "SeparatorPressure",
+          "value": 850.0,
+          "unit": "kPa"
+        },
+        {
+          "name": "SeparatorTemperature",
+          "value": 48.0,
+          "unit": "C"
+        }
+      ]
+    },
+    "thermal": {
+      "name": "Ramey",
+      "parameters": [
+        {
+          "name": "ThermalConductivity",
+          "value": 2.6,
+          "unit": "W/mK"
+        },
+        {
+          "name": "HeatCapacity",
+          "value": 920.0,
+          "unit": "J/kgK"
+        }
+      ]
+    },
+    "surface": {
+      "name": "SteadyState",
+      "parameters": [
+        {
+          "name": "PipelineHeatLoss",
+          "value": 0.5,
+          "unit": "-"
+        }
+      ]
+    },
+    "options": {
+      "maxIterations": 120,
+      "convergenceTolerance": 0.000001,
+      "timeStepSeconds": 30
+    }
+  },
+  "constraints": {
+    "minWellheadPressureKpa": 7000.0,
+    "maxWellheadPressureKpa": 12000.0,
+    "maxBottomholePressureKpa": 26000.0,
+    "maxLiquidRateStbPerDay": 18000.0,
+    "maxGasRateMscfPerDay": 12.0,
+    "maxWaterCutFraction": 0.65,
+    "minTemperatureC": 15.0,
+    "maxTemperatureC": 160.0
+  },
+  "environment": {
+    "ambientTemperatureC": 28.0,
+    "surfacePressureKpa": 101.3,
+    "geothermalGradientCPer100m": 3.2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "4ovsZbqMwzY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\gjcar\\Documents\\oilsim2\\OilSimulationApi\\OilSimulation.Application\\OilSimulation.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gjcar\\.nuget\\packages\\fluentvalidation\\11.10.0\\fluentvalidation.11.10.0.nupkg.sha512"
+  ],
+  "logs": []
+}
