@@ -215,5 +215,8 @@
     "ambientTemperatureC": 28.0,
     "surfacePressureKpa": 101.3,
     "geothermalGradientCPer100m": 3.2
+  },
+  "discretization": {
+    "segmentLengthMeters": 50.0
   }
 }

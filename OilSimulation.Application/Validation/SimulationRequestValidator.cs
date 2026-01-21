@@ -47,6 +47,10 @@ public sealed class SimulationRequestValidator : AbstractValidator<SimulationReq
         RuleFor(request => request.Environment)
             .NotNull()
             .SetValidator(new EnvironmentalConditionsValidator());
+
+        RuleFor(request => request.Discretization)
+            .NotNull()
+            .SetValidator(new DiscretizationSettingsValidator());
     }
 }
 
@@ -390,5 +394,13 @@ public sealed class EnvironmentalConditionsValidator : AbstractValidator<Environ
         RuleFor(data => data.AmbientTemperatureC).InclusiveBetween(-50m, 70m);
         RuleFor(data => data.SurfacePressureKpa).GreaterThan(50m);
         RuleFor(data => data.GeothermalGradientCPer100m).GreaterThan(0m);
+    }
+}
+
+public sealed class DiscretizationSettingsValidator : AbstractValidator<DiscretizationSettings>
+{
+    public DiscretizationSettingsValidator()
+    {
+        RuleFor(data => data.SegmentLengthMeters).GreaterThan(0m);
     }
 }

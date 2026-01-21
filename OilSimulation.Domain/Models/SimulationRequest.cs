@@ -13,7 +13,8 @@ public sealed record SimulationRequest(
     ArtificialLiftData? ArtificialLift,
     ModelConfiguration Models,
     OperationalConstraints Constraints,
-    EnvironmentalConditions Environment);
+    EnvironmentalConditions Environment,
+    DiscretizationSettings Discretization);
 
 public sealed record ReservoirData(
     string Name,
@@ -177,3 +178,6 @@ public sealed record EnvironmentalConditions(
     decimal AmbientTemperatureC,
     decimal SurfacePressureKpa,
     decimal GeothermalGradientCPer100m);
+
+public sealed record DiscretizationSettings(
+    decimal SegmentLengthMeters);
